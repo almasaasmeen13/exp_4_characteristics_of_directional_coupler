@@ -14,7 +14,10 @@ Klystron power supply, klystron mount with tube, isolator, variable attenuator, 
 
 ---
 
-## Theory
+## Theory:
+A directional coupler is a passive microwave device used to sample a small amount of power from a transmission line. It has four ports: input, through, coupled and isolated ports.
+
+Its main characteristics are coupling factor, directivity, isolation and insertion loss. It is used to measure forward and reflected power in RF and microwave systems.
 
 # Directional Coupler
 
@@ -70,7 +73,8 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="1600" height="926" alt="WhatsApp Image 2026-12-12 at 8 27 44 AM" src="https://github.com/user-attachments/assets/1d1fc59f-a72b-4b38-a18a-4110e1f2cfef" />
+
 
 
 ## Precautions
@@ -82,5 +86,5 @@ Directivity (dB) = P3-P4
 ---
 
 ## Conclusion
+The directional coupler was studied successfully, and its working principle was verified. The coupling, isolation, directivity, and transmission characteristics were observed. Thus, the directional coupler was found to be useful for sampling and measuring microwave power in transmission systems.
 
-*(Write your own.)*
